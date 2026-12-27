@@ -110,15 +110,13 @@ export default function About() {
         <div className="flex flex-wrap gap-3">
           {[
             { label: "TypeScript · Node.js", emoji: "#️⃣" },
-            { label: "Java · SpringBoot", emoji: "♨️" },
             { label: "Python", emoji: "🐍" },
+            { label: "Java · SpringBoot", emoji: "♨️" },
             { label: "React · ReactNative", emoji: "⚛️" },
-            { label: "Angular", emoji: "🅰️" },
             { label: "Docker", emoji: "🐳" },
             { label: "Hugging Face", emoji: "🤗" },
             { label: "Ollama", emoji: "🦙" },
             { label: "Cloud Services", emoji: "☁️" },
-            { label: "NoSQL", emoji: "🍃" },
             { label: "SQL", emoji: "⛃" },
           ].map(({ label, emoji }) => (
             <span
