@@ -23,10 +23,9 @@ src/
 │   ├── 2025/
 │   └── 2026/
 ├── pages/
-│   ├── Home.tsx
+│   ├── About.tsx      # Home page (/)
 │   ├── Posts.tsx
-│   ├── Post.tsx
-│   └── About.tsx
+│   └── Post.tsx
 └── components/
     ├── Layout.tsx
     ├── PostCard.tsx

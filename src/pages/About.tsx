@@ -1,22 +1,35 @@
 import GitHubStats from "../components/GitHubStats";
 import MetaTags from "../components/MetaTags";
+import SocialLinks from "../components/SocialLinks";
 import Timeline from "../components/Timeline";
 import { SITE, SOCIAL } from "../config";
 
 export default function About() {
   return (
-    <div className="max-w-2xl mx-auto px-4 pt-14 pb-16">
-      <MetaTags
-        title="About"
-        description="Learn more about Diego González Suárez, software and web engineer."
-      />
-      <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-8">
-        About
-      </h1>
+    <div className="max-w-2xl mx-auto px-4 pt-16 pb-16">
+      <MetaTags />
+      {/* Hero */}
+      <section className="mb-14 flex items-center gap-10">
+        <img
+          src={`${import.meta.env.BASE_URL}profile.jpg`}
+          alt={SITE.name}
+          className="w-36 h-40 rounded-full object-cover shrink-0"
+        />
+
+        <div>
+          <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100 mb-2">
+            Hi, I'm {SITE.handle} 👋
+          </h1>
+          <p className="text-gray-600 dark:text-gray-400 text-lg leading-relaxed mb-6">
+            {SITE.tagline}
+          </p>
+          <SocialLinks />
+        </div>
+      </section>
 
       <div className="prose">
         <p>
-          Hi! I'm <b>{SITE.name}</b> — a software and web engineer from Spain 🇪🇸
+          A software, web engineer and PhD Student from Spain 🇪🇸
           passionate about building software and sharing what I learn along the
           way. I consider myself as a proactive person who likes to look for new
           personal and professional opportunities towards improving my career

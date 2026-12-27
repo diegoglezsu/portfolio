@@ -29,9 +29,6 @@ export default function Header() {
           <NavLink to="/posts" className={navLinkClass}>
             Posts
           </NavLink>
-          <NavLink to="/about" className={navLinkClass}>
-            About
-          </NavLink>
           <SearchButton />
 
           <ThemeToggle />
@@ -90,13 +87,6 @@ export default function Header() {
               onClick={() => setMenuOpen(false)}
             >
               Posts
-            </NavLink>
-            <NavLink
-              to="/about"
-              className={navLinkClass}
-              onClick={() => setMenuOpen(false)}
-            >
-              About
             </NavLink>
             <div className="flex gap-2 flex-col items-start">
               <SearchButton />

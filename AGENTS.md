@@ -72,7 +72,7 @@ src/
 ### Naming
 - Variables/functions: camelCase (`getAllPosts`).
 - Components/files: PascalCase.
-- Global constants: UPPER_SNAKE_CASE (`HOME_POST_LIMIT`).
+- Global constants: UPPER_SNAKE_CASE (`SITE`, `SOCIAL`).
 - Types/interfaces: PascalCase (`PostMeta`).
 - Post slugs: kebab-case or `YYYY/slug`.
 

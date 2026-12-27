@@ -32,6 +32,3 @@ export const SOCIAL = {
   email: "diegogs1451@gmail.com",
   email2: "gonzalezsdiego@uniovi.es",
 };
-
-/** Number of posts shown on the home page */
-export const HOME_POST_LIMIT = 5;
