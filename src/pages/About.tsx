@@ -58,7 +58,13 @@ export default function About() {
         <Timeline
           items={[
             {
-              date: "January 2026 – present",
+              date: "November 2026 – present",
+              title: "PhD Student",
+              subtitle: "University of Oviedo",
+              description: "FPI Predoctoral Research Training Grants (Project code: MCINN-23-PID2022-139886NB-I00)"
+            },
+            {
+              date: "January 2026 – November 2026",
               title: "Researcher",
               subtitle: "University of Oviedo",
               description:
